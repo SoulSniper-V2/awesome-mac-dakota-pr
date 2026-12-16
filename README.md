@@ -6,6 +6,8 @@ Every entry was checked against its official site, docs, or repo between **2026-
 
 **72 apps** across **11 categories** · 72 verified · 25 open-source.
 
+> Only want open-source apps? See the sister list [Awesome OSS macOS](https://github.com/Awesome-llms-labs/awesome-oss-macos): 135 open-source Mac apps, every license verified.
+
 ## Contents
 
 - [Productivity](#productivity)
