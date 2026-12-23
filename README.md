@@ -186,7 +186,7 @@ Notes apps, markdown editors, and writing environments.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Add entries to `data/apps.json`, then regenerate this README with `python3 generate_readme.py`.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Add entries to `data/apps.json` only; this README is regenerated automatically after each merge.
 
 ## License
 
