@@ -36,3 +36,7 @@ Thanks for helping keep this the most current directory of great macOS apps!
 - Pricing and license claims come from the official pricing page, App Store listing, or repo license file — never inferred.
 - Entries that can't be verified on an official source carry `verified: false`.
 - Notable exclusions (checked but rejected) go in `docs/excluded-and-retired.md` with a reason.
+
+## Link checks
+
+PR CI checks only the links your PR adds or changes with [lychee](https://github.com/lycheeverse/lychee); those must resolve. Dead links already in the list don't block your PR: a weekly scan keeps them in a single "Dead links report" issue for maintainers.
