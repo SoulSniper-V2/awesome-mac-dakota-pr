@@ -31,10 +31,6 @@ jobs:
           python-version: "3.12"
       - name: Validate apps.json (schema, license/pricing consistency, clean URLs)
         run: python3 scripts/validate_data.py
-      - name: README.md must match generate_readme.py output
-        run: |
-          python3 generate_readme.py
-          if ! git diff --exit-code -- README.md; then
-            echo "::error file=README.md::README.md is generated. Edit data/apps.json, run 'python3 generate_readme.py', and commit the result. Do not edit README.md by hand."
-            exit 1
-          fi
+      # README.md is regenerated on main after merge by
+      # .github/workflows/regenerate-readme.yml, so PRs only edit
+      # data/apps.json and never need to rebase just to refresh totals.
